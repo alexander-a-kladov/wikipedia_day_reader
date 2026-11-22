@@ -1,0 +1,45 @@
+{
+  "https://en.wikipedia.org/wiki/Steven_Spielberg": {
+    "title": "Steven Spielberg",
+    "text": "<div>1946   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Steven_Spielberg\" target=\"_blank\">Steven Spielberg</a>, American director, producer, and screenwriter, co-founded <a href=\"https://en.wikipedia.org/wiki/DreamWorks_Pictures\" target=\"_blank\">DreamWorks</a>.</div><div>📖<a href=\"https://archive.org/details/stevenspielberg0000horn/mode/2up\" target=\"_blank\">Steven Spielberg by Horn, Geoffrey M 2002</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/12-18_5903697665.webp",
+      "/images/12-18_27f0ded46b.webp",
+      "/images/12-18_fa3655af98.webp",
+      "/images/12-18_0d0977086f.webp",
+      "/images/12-18_0ecee9f46b.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-22",
+      "url": "12-18-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/2001": {
+    "title": "Billie Eilish",
+    "text": "<a href=\"https://en.wikipedia.org/wiki/2001\" target=\"_blank\">2001</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Billie_Eilish\" target=\"_blank\">Billie Eilish</a>, American singer.",
+    "section": "births",
+    "tags": [
+      "Music"
+    ],
+    "images": [
+      "/images/12-18_2d665294c4.webp",
+      "/images/12-18_e5ce0af9d6.webp",
+      "/images/12-18_fa819ae38e.webp",
+      "/images/12-18_0938b420a8.webp",
+      "/images/12-18_fb8eed3c13.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-22",
+      "url": "12-18-2"
+    }
+  }
+}

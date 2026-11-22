@@ -1,0 +1,43 @@
+{
+  "https://en.wikipedia.org/wiki/1915": {
+    "title": "Édith Piaf",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1915\" target=\"_blank\">1915</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Édith_Piaf\" target=\"_blank\">Édith Piaf</a>, French singer-songwriter and actress (died 1963).</div><div>🎵<a href=\"https://archive.org/details/lp_edith-piaf_edith-piaf\" target=\"_blank\">Edith Piaf by Edith Piaf 1963</a></div>",
+    "section": "births",
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "images": [
+      "/images/12-19_32e8fe7c8c.webp",
+      "/images/12-19_86cdce34f9.webp",
+      "/images/12-19_5111de7f0a.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-22",
+      "url": "12-19-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1852": {
+    "title": "Albert Abraham Michelson",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1852\" target=\"_blank\">1852</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Albert_Abraham_Michelson\" target=\"_blank\">Albert Abraham Michelson</a>, Prussian-American physicist, chemist, and academic, <a href=\"https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics\" target=\"_blank\">Nobel Prize</a> laureate (died 1931).</div><div>📖<a href=\"https://archive.org/details/michelsonspeedo00jaff\" target=\"_blank\">Michelson and the speed of light by Jaffe, Bernard 1960</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/12-19_1105c7ea07.webp",
+      "/images/12-19_047b1edb98.webp",
+      "/images/12-19_06e6728c37.webp",
+      "/images/12-19_1b6117318e.webp",
+      "/images/12-19_449352ed03.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-22",
+      "url": "12-19-2"
+    }
+  }
+}
