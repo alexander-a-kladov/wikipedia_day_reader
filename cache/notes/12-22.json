@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1887": {
+    "title": "Srinivasa Ramanujan",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1887\" target=\"_blank\">1887</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Srinivasa_Ramanujan\" target=\"_blank\">Srinivasa Ramanujan</a>, Indian mathematician and theorist (died 1920).</div><div>📖<a href=\"https://archive.org/details/srinivasaramanuj0000srin\" target=\"_blank\">Srinivasa Ramanujan : a mathematical genius by Srinivasa Rao, K., 1998</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/12-22_f03150415c.webp",
+      "/images/12-22_605e8bdc19.webp",
+      "/images/12-22_7e865712e4.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-23",
+      "url": "12-22-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1666": {
+    "title": "Guru Gobind Singh",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1666\" target=\"_blank\">1666</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Guru_Gobind_Singh\" target=\"_blank\">Guru Gobind Singh</a>, Indian guru and poet (died 1708).</div><div>📖<a href=\"https://archive.org/details/life-of-guru-gobind-singh\" target=\"_blank\">Life Of Guru Gobind Singh by Kartar Singh Prof. 1968</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/12-22_8d71edc4b5.webp",
+      "/images/12-22_540e0fa16b.webp",
+      "/images/12-22_b82b952ada.webp",
+      "/images/12-22_16477f3efc.webp",
+      "/images/12-22_514cbd46b2.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-23",
+      "url": "12-22-2"
+    }
+  }
+}

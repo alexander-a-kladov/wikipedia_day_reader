@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/Emanuel_Lasker": {
+    "title": "Emanuel Lasker",
+    "text": "<div>1868   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Emanuel_Lasker\" target=\"_blank\">Emanuel Lasker</a>, German chess player, mathematician, and philosopher (died 1941).</div><div>📖<a href=\"https://archive.org/details/whylaskermatters0000solt\" target=\"_blank\">Why Lasker matters by Soltis, Andy 2006</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/12-24_0ccb15772e.webp",
+      "/images/12-24_ebcf8dfe08.webp",
+      "/images/12-24_95fc501cfa.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-23",
+      "url": "12-24-2"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1905": {
+    "title": "Howard Hughes",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1905\" target=\"_blank\">1905</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Howard_Hughes\" target=\"_blank\">Howard Hughes</a>, American businessman, engineer, and pilot (died 1976).</div><div>📖<a href=\"https://archive.org/details/howard-hughes-his-life-and-madness/mode/2up\" target=\"_blank\">Howard Hughes: His Life and Madness by Donald L. Barlett and James B. Steele 1979</a></div>",
+    "section": "births",
+    "tags": [
+      "Inventions"
+    ],
+    "images": [
+      "/images/12-24_2e218aaf8b.webp",
+      "/images/12-24_5d614fbd56.webp",
+      "/images/12-24_382ec4cef3.webp",
+      "/images/12-24_5e813e8466.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-23",
+      "url": "12-24-1"
+    }
+  }
+}

@@ -1407,5 +1407,40 @@
       "Literature",
       "Science"
     ]
+  },
+  {
+    "notes": "notes/12-21.json",
+    "tags": [
+      "Art",
+      "Literature",
+      "Music"
+    ]
+  },
+  {
+    "notes": "notes/12-22.json",
+    "tags": [
+      "Literature",
+      "Science"
+    ]
+  },
+  {
+    "notes": "notes/12-23.json",
+    "tags": [
+      "Art"
+    ]
+  },
+  {
+    "notes": "notes/12-24.json",
+    "tags": [
+      "Inventions",
+      "Science"
+    ]
+  },
+  {
+    "notes": "notes/12-25.json",
+    "tags": [
+      "Music",
+      "Science"
+    ]
   }
 ]

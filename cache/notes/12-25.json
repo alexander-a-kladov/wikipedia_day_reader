@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1642": {
+    "title": "Isaac Newton",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1642\" target=\"_blank\">1642</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Isaac_Newton\" target=\"_blank\">Isaac Newton</a>, English physicist and mathematician (died 1727).</div><div>📖<a href=\"https://archive.org/details/isaacnewton0000barn_k2k2\" target=\"_blank\">Isaac Newton by Barnham, Kay 2014</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/12-25_e1744bb4ff.webp",
+      "/images/12-25_2f815f5dcc.webp",
+      "/images/12-25_9ce03c0b54.webp",
+      "/images/12-25_f34174c38d.webp",
+      "/images/12-25_1f5d75ec48.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-23",
+      "url": "12-25-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1815": {
+    "title": "The Handel and Haydn Society",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1815\" target=\"_blank\">1815</a> – The <a href=\"https://en.wikipedia.org/wiki/Handel_and_Haydn_Society\" target=\"_blank\">Handel and Haydn Society</a>, oldest continually performing arts organization in the United States, gives its first performance.</div><div>📖<a href=\"https://archive.org/details/historyofhandelh212perk/page/n7/mode/2up\" target=\"_blank\">History of the Handel and Haydn Society (founded A.D. 1815) by Perkins, Charles C. (Charles Callahan), 1823-1886; Dwight, John Sullivan, 1813-1893; Bradbury, William F. (William Frothingham), 1829-1914; Guild, Courtenay, 1863-1946; Handel and Haydn Society (Boston, Mass.) 1893</a></div>",
+    "section": "events",
+    "tags": [
+      "Music"
+    ],
+    "images": [
+      "/images/12-25_7a982fcb9e.webp",
+      "/images/12-25_40ad7c7b67.webp",
+      "/images/12-25_fd3f6497b0.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-23",
+      "url": "12-25-2"
+    }
+  }
+}

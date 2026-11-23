@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/1940": {
+    "title": "Frank Zappa",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1940\" target=\"_blank\">1940</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Frank_Zappa\" target=\"_blank\">Frank Zappa</a>, American singer-songwriter, guitarist, composer and producer (died 1993).</div><div>🎵<a href=\"https://archive.org/details/01HeavyDutyJudy/01-heavy_duty_judy.mp3\" target=\"_blank\">Frank Zappa - The Best Band You Never Heard In Your Life by Frank Zappa 1991</a></div>",
+    "section": "births",
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "images": [
+      "/images/12-21_a691b92179.webp",
+      "/images/12-21_27f1ed9f4e.webp",
+      "/images/12-21_4def2d2dc8.webp",
+      "/images/12-21_a004e758c3.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-22",
+      "url": "12-21-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Leopold_von_Ranke": {
+    "title": "Leopold von Ranke",
+    "text": "<div>1795   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Leopold_von_Ranke\" target=\"_blank\">Leopold von Ranke</a>, German historian, author, and academic (died 1886).</div><div>📖<a href=\"https://archive.org/details/in.ernet.dli.2015.183555/mode/2up\" target=\"_blank\">Universal History by Leopold Von Ranke 1884</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/12-21_9951c4ca0e.webp",
+      "/images/12-21_caf120cbc1.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-22",
+      "url": "12-21-2"
+    }
+  }
+}
