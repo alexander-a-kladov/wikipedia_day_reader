@@ -1,0 +1,43 @@
+{
+  "https://en.wikipedia.org/wiki/1865": {
+    "title": "Félix Vallotton",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1865\" target=\"_blank\">1865</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Félix_Vallotton\" target=\"_blank\">Félix Vallotton</a>, Swiss/French painter (died 1925).</div><div><br></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/12-28_650ecb246a.webp",
+      "/images/12-28_ffc8772e6b.webp",
+      "/images/12-28_b36aaabe81.webp",
+      "/images/12-28_1a2272f170.webp",
+      "/images/12-28_2e27886e65.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-28-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Denzel_Washington": {
+    "title": "Denzel Washington",
+    "text": "<div>1954   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Denzel_Washington\" target=\"_blank\">Denzel Washington</a>, American actor, director, and producer.</div><div><a href=\"https://archive.org/details/denzelwashington0000fein\" target=\"_blank\">📖Denzel Washington by Feinstein, Stephen 2009</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/12-28_558198fee0.webp",
+      "/images/12-28_dab8b410a1.webp",
+      "/images/12-28_616a30ea2b.webp",
+      "/images/12-28_7db6698a35.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-28-2"
+    }
+  }
+}

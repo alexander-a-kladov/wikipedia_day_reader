@@ -1,0 +1,39 @@
+{
+  "https://en.wikipedia.org/wiki/1865": {
+    "title": "Rudyard Kipling",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1865\" target=\"_blank\">1865</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Rudyard_Kipling\" target=\"_blank\">Rudyard Kipling</a>, Indian-English author and poet, <a href=\"https://en.wikipedia.org/wiki/Nobel_Prize_in_Literature\" target=\"_blank\">Nobel Prize</a> laureate (died 1936).</div><div>📖<a href=\"https://archive.org/details/rudyard-kipling_the-jungle-book\" target=\"_blank\">The Jungle Book by Rudyard Kipling by Rudyard Kipling</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/12-30_cddcc667b2.webp",
+      "/images/12-30_ae14a69f53.webp",
+      "/images/12-30_b8062dfd3d.webp",
+      "/images/12-30_48a3b6dd0c.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-30-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1905": {
+    "title": "Daniil Kharms",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1905\" target=\"_blank\">1905</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Daniil_Kharms\" target=\"_blank\">Daniil Kharms</a>, Russian poet, author, and playwright (died 1942).</div><div>📖<a href=\"https://archive.org/details/charmsofharmssel0000khar\" target=\"_blank\">The charms of harms : selected poems by Kharms, Daniil 2011</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/12-30_86f677ea4e.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-30-2"
+    }
+  }
+}

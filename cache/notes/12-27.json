@@ -1,0 +1,45 @@
+{
+  "https://en.wikipedia.org/wiki/1901": {
+    "title": "Marlene Dietrich",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1901\" target=\"_blank\">1901</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Marlene_Dietrich\" target=\"_blank\">Marlene Dietrich</a>, German-American actress and singer (died 1992).</div><div>📖<a href=\"https://archive.org/details/marlenedietrich00morl\" target=\"_blank\">Marlene Dietrich by Morley, Sheridan 1977</a></div>",
+    "section": "births",
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "images": [
+      "/images/12-27_2df3688fe5.webp",
+      "/images/12-27_52515d0f3c.webp",
+      "/images/12-27_df5ee4fe65.webp",
+      "/images/12-27_eceb9d8e78.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-27-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1831": {
+    "title": "Charles Darwin",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1831\" target=\"_blank\">1831</a> – <a href=\"https://en.wikipedia.org/wiki/Charles_Darwin\" target=\"_blank\">Charles Darwin</a> embarks on <a href=\"https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle\" target=\"_blank\">his journey</a> aboard <a href=\"https://en.wikipedia.org/wiki/HMS_Beagle\" target=\"_blank\">HMS&nbsp;Beagle</a>, during which he will begin to formulate his theory of <a href=\"https://en.wikipedia.org/wiki/Evolution\" target=\"_blank\">evolution</a>.</div><div><a href=\"https://archive.org/details/TheAutobiographyOfCharlesDarwin1809-1882\" target=\"_blank\">📖THE AUTOBIOGRAPHY OF CHARLES DARWIN</a></div>",
+    "section": "events",
+    "tags": [
+      "Science",
+      "Exploration"
+    ],
+    "images": [
+      "/images/12-27_500fbbec68.webp",
+      "/images/12-27_37ab59fd45.webp",
+      "/images/12-27_d49d0f643d.webp",
+      "/images/12-27_069544fa83.webp",
+      "/images/12-27_032bd25742.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-27-2"
+    }
+  }
+}

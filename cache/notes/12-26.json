@@ -1,0 +1,44 @@
+{
+  "https://en.wikipedia.org/wiki/1891": {
+    "title": "Henry Miller",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1891\" target=\"_blank\">1891</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Henry_Miller\" target=\"_blank\">Henry Miller</a>, American author and painter (died 1980).</div><div>📖<a href=\"https://archive.org/details/henrymiller00brow\" target=\"_blank\">Henry Miller by Brown, J. D. (James Dale) 1986</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/12-26_b3fa756f85.webp",
+      "/images/12-26_09f3b6f185.webp",
+      "/images/12-26_c26eb2b8a9.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-26-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1791": {
+    "title": "Charles Babbage",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1791\" target=\"_blank\">1791</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Charles_Babbage\" target=\"_blank\">Charles Babbage</a>, English mathematician and engineer, invented the <a href=\"https://en.wikipedia.org/wiki/Difference_engine\" target=\"_blank\">Difference engine</a> (died 1871).</div><div><a href=\"https://archive.org/details/charlesbabbage0000unse\" target=\"_blank\">📖Charles Babbage, father of the computer by Halacy, D. S. (Daniel Stephen) 1970</a></div>",
+    "section": "births",
+    "tags": [
+      "Science",
+      "Inventions"
+    ],
+    "images": [
+      "/images/12-26_11483ba7aa.webp",
+      "/images/12-26_1df956b6b9.webp",
+      "/images/12-26_0e9fc895ec.webp",
+      "/images/12-26_0dff27c6ed.webp",
+      "/images/12-26_1b47d5f57e.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-26-2"
+    }
+  }
+}

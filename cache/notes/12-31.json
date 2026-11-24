@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/Horacio_Quiroga": {
+    "title": "Horacio Quiroga",
+    "text": "<div>1878   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Horacio_Quiroga\" target=\"_blank\">Horacio Quiroga</a>, Uruguayan-Argentinian author, poet, and playwright (died 1937).</div><div><br></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/12-31_980b607461.webp",
+      "/images/12-31_42ac0b674f.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-31-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1842": {
+    "title": "Giovanni Boldini",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1842\" target=\"_blank\">1842</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Giovanni_Boldini\" target=\"_blank\">Giovanni Boldini</a>, Italian painter (died 1931).</div><div>📖<a href=\"https://archive.org/details/preraphaeliteoth0000unse\" target=\"_blank\">Pre-Raphaelite and other masters : the Andrew Lloyd Webber Collection 2003</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/12-31_18e0d6c977.webp",
+      "/images/12-31_60a63647fd.webp",
+      "/images/12-31_a961249865.webp",
+      "/images/12-31_1b8944ab94.webp",
+      "/images/12-31_e19f6c60c1.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-11-24",
+      "url": "12-31-2"
+    }
+  }
+}
