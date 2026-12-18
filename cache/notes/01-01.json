@@ -1,0 +1,44 @@
+{
+  "https://en.wikipedia.org/wiki/1864": {
+    "title": "📸Alfred Stieglitz🌟",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1864\" target=\"_blank\">1864</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Alfred_Stieglitz\" target=\"_blank\">Alfred Stieglitz</a>, American photographer and curator (died 1946).</div><div>📖<a href=\"https://archive.org/details/georgiaokeeffeal0000rich/mode/2up\" target=\"_blank\">Georgia O'Keeffe and Alfred Stieglitz by Richter, Peter-Cornell 2006</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-01_0f946f0cb5.webp",
+      "/images/01-01_f2f358ce91.webp",
+      "/images/01-01_b0ceab3f52.webp",
+      "/images/01-01_8c95da061b.webp",
+      "/images/01-01_8e0315cfd2.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-18",
+      "url": "01-01-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1818": {
+    "title": "📖Frankenstein; or, The Modern Prometheus🔥",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1818\" target=\"_blank\">1818</a> – <a href=\"https://en.wikipedia.org/wiki/Mary_Shelley\" target=\"_blank\">Mary Wollstonecraft Shelley</a> (anonymously) publishes the pioneering work of science fiction, <a href=\"https://en.wikipedia.org/wiki/Frankenstein\" target=\"_blank\">Frankenstein; or, The Modern Prometheus</a>, in London.</div><div><a href=\"https://archive.org/details/dr-frankestein-mary-wollstonecraft-shelley/mode/2up\" target=\"_blank\">📖Dr Frankestein - Mary Wollstonecraft Shelley by Selma Dimirijevich</a></div>",
+    "section": "events",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-01_4992686762.webp",
+      "/images/01-01_8a04d4c9b7.webp",
+      "/images/01-01_23e8c63293.webp",
+      "/images/01-01_6973b68630.webp",
+      "/images/01-01_aa8b49b1d6.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-18",
+      "url": "01-01-2"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "https://en.wikipedia.org/wiki/1837": {
+    "title": "Mily Balakirev",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1837\" target=\"_blank\">1837</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Mily_Balakirev\" target=\"_blank\">Mily Balakirev</a>, Russian pianist and composer (died 1910)</div><div>🎵<a href=\"https://archive.org/details/SymphonyNo.1InCMajor\" target=\"_blank\">Symphony No.1 in C Major by Mily Balakirev</a></div>",
+    "section": "births",
+    "tags": [
+      "Music"
+    ],
+    "images": [
+      "/images/01-02_491f71aa7a.webp",
+      "/images/01-02_52cf9d3fda.webp",
+      "/images/01-02_6be3d81e1f.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-18",
+      "url": "01-02-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1920": {
+    "title": "Isaac Asimov",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1920\" target=\"_blank\">1920</a> (probable) – Birthday of <a href=\"https://en.wikipedia.org/wiki/Isaac_Asimov\" target=\"_blank\">Isaac Asimov</a>, American writer and professor of biochemistry (died 1992).</div><div>📖<a href=\"https://archive.org/details/bwb_W9-CQP-701\" target=\"_blank\">Isaac Asimov Extraterrestrial Civilizations by Isaac Asimov 1979</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-02_f2e1578c1a.webp",
+      "/images/01-02_45b4ef30ef.webp",
+      "/images/01-02_fd8d04e299.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-18",
+      "url": "01-02-2"
+    }
+  }
+}

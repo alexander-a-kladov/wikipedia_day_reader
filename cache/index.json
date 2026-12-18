@@ -1,5 +1,27 @@
 [
   {
+    "notes": "notes/01-01.json",
+    "tags": [
+      "Art",
+      "Literature"
+    ]
+  },
+  {
+    "notes": "notes/01-02.json",
+    "tags": [
+      "Literature",
+      "Music"
+    ]
+  },
+  {
+    "notes": "notes/01-03.json",
+    "tags": [
+      "Art",
+      "Literature",
+      "Music"
+    ]
+  },
+  {
     "notes": "notes/06-01.json",
     "tags": [
       "Music",

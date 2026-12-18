@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1892": {
+    "title": "J.R.R. Tolkien",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1892\" target=\"_blank\">1892</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/J.R.R._Tolkien\" target=\"_blank\">J.R.R. Tolkien</a>, English writer, poet, and philologist (died 1973).</div><div>📖<a href=\"https://archive.org/details/89ee-622230907c-6ff-3175bd-3f-30b-80ec/mode/2up\" target=\"_blank\">The Hobbit (Comic) by J.R.R. Tolkien, David Wenzel by J.R.R. Tolkien, David Wenzel</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-03_ae80cb41aa.webp",
+      "/images/01-03_3bf8627920.webp",
+      "/images/01-03_c02f67328b.webp",
+      "/images/01-03_0e74e4b245.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-18",
+      "url": "01-03-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/George_Martin": {
+    "title": "George Martin",
+    "text": "<div>1926 – Birthday of <a href=\"https://en.wikipedia.org/wiki/George_Martin\" target=\"_blank\">George Martin</a>, English composer, conductor, and producer (died 2016).</div><div>📖&nbsp;<a href=\"https://archive.org/details/bwb_S0-BNI-996\" target=\"_blank\">The compleat beatles by Milton Okun 1981</a></div>",
+    "section": "births",
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "images": [
+      "/images/01-03_d1cc5ba89c.webp",
+      "/images/01-03_c94c2eda85.webp",
+      "/images/01-03_cda57509d8.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-18",
+      "url": "01-03-2"
+    }
+  }
+}
