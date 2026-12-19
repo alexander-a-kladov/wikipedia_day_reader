@@ -22,6 +22,27 @@
     ]
   },
   {
+    "notes": "notes/01-04.json",
+    "tags": [
+      "Literature",
+      "Science"
+    ]
+  },
+  {
+    "notes": "notes/01-05.json",
+    "tags": [
+      "Art",
+      "Literature"
+    ]
+  },
+  {
+    "notes": "notes/01-06.json",
+    "tags": [
+      "Art",
+      "Music"
+    ]
+  },
+  {
     "notes": "notes/06-01.json",
     "tags": [
       "Music",

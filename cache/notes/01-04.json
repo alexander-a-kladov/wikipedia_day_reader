@@ -1,0 +1,38 @@
+{
+  "https://en.wikipedia.org/wiki/1940": {
+    "title": "Brian Josephson",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1940\" target=\"_blank\">1940</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Brian_Josephson\" target=\"_blank\">Brian Josephson</a>, Welsh physicist and academic, <a href=\"https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics\" target=\"_blank\">Nobel Prize</a> laureate.</div><div>📖<a href=\"https://archive.org/details/nobelprizeconver00eccl\" target=\"_blank\">Nobel Prize conversations with Sir John Eccles, Roger Sperry, Ilya Prigogine, Brian Josephson by Eccles, John C. (John Carew), Sir; Cousins, Norman 1985</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/01-04_059b37bc36.webp",
+      "/images/01-04_102d62a310.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-19",
+      "url": "01-04-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1853": {
+    "title": "Twelve Years a Slave",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1853\" target=\"_blank\">1853</a> – After having been kidnapped and sold into slavery in the American South, <a href=\"https://en.wikipedia.org/wiki/Solomon_Northup\" target=\"_blank\">Solomon Northup</a> regains his freedom; his memoir <a href=\"https://en.wikipedia.org/wiki/Twelve_Years_a_Slave\" target=\"_blank\">Twelve Years a Slave</a> later becomes a national bestseller.</div><div>📖<a href=\"https://archive.org/details/twelveyearsslave0000nort_p0x5\" target=\"_blank\">Twelve years a slave by Northup, Solomon 2013</a></div>",
+    "section": "events",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-04_bce08614df.webp",
+      "/images/01-04_72b9ec3eea.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-19",
+      "url": "01-04-2"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "https://en.wikipedia.org/wiki/1875": {
+    "title": "The Palais Garnier",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1875\" target=\"_blank\">1875</a> – The <a href=\"https://en.wikipedia.org/wiki/Palais_Garnier\" target=\"_blank\">Palais Garnier</a>, one of the most famous <a href=\"https://en.wikipedia.org/wiki/Opera_house\" target=\"_blank\">opera houses</a> in the world, is inaugurated in Paris.</div><div>📖<a href=\"https://archive.org/details/histoiredelopera0000dupe/mode/2up\" target=\"_blank\">Histoire de l'Opéra de Paris : un siècle au palais Garnier by Dupêchez, Charles 1984</a></div>",
+    "section": "events",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-05_2eb00e5c62.webp",
+      "/images/01-05_243960d866.webp",
+      "/images/01-05_9dd8a18d6f.webp",
+      "/images/01-05_f99a95179b.webp",
+      "/images/01-05_2cbb901145.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-19",
+      "url": "01-05-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Hayao_Miyazaki": {
+    "title": "Hayao Miyazaki",
+    "text": "<div>1941 – Birthday of <a href=\"https://en.wikipedia.org/wiki/Hayao_Miyazaki\" target=\"_blank\">Hayao Miyazaki</a>, Japanese animator, director, and screenwriter.</div><div>📖<a href=\"https://archive.org/details/the-art-of-my-neighbour-totoro/1%20The%20Art%20of%20My%20Neighbour%20Totoro/\" target=\"_blank\">The Art of My Neighbor Totoro: A Film by Hayao Miyazaki by Hayao Miyazaki 2005</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-05_313a8ea021.webp",
+      "/images/01-05_5d72a36516.webp",
+      "/images/01-05_c1f5e3676f.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-19",
+      "url": "01-05-2"
+    }
+  }
+}

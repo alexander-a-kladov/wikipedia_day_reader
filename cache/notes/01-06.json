@@ -1,0 +1,44 @@
+{
+  "https://en.wikipedia.org/wiki/1832": {
+    "title": "Gustave Doré",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1832\" target=\"_blank\">1832</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Gustave_Doré\" target=\"_blank\">Gustave Doré</a>, French painter and sculptor (died 1883).</div><div>📖<a href=\"https://archive.org/details/doregustavethebibleillustratedpilsbury1951/mode/2up\" target=\"_blank\">Gustave Dore : The Bible Illustrated Topics Dore, Gustave, The Bible Illustrated, Pilsbury, 1951</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-06_838886e082.webp",
+      "/images/01-06_5b7df38d91.webp",
+      "/images/01-06_d2e9c62cd8.webp",
+      "/images/01-06_90efad79ab.webp",
+      "/images/01-06_85ea3fa389.webp",
+      "/images/01-06_a20b32b648.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-19",
+      "url": "01-06-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1872": {
+    "title": "🎼🇷🇺Alexander Scriabin🎹🎶",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1872\" target=\"_blank\">1872</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Alexander_Scriabin\" target=\"_blank\">Alexander Scriabin</a>, Russian pianist and composer (died 1915).</div><div><a href=\"https://archive.org/details/berman-plays-scriabin\" target=\"_blank\">🎼Berman Plays Scriabin by Alexander Scriabin</a></div>",
+    "section": "births",
+    "tags": [
+      "Music"
+    ],
+    "images": [
+      "/images/01-06_4076764762.webp",
+      "/images/01-06_7bfaae0d2f.webp",
+      "/images/01-06_4a73e0b4ec.webp",
+      "/images/01-06_2b369584a2.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-19",
+      "url": "01-06-2"
+    }
+  }
+}
