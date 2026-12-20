@@ -1,0 +1,36 @@
+{
+  "https://en.wikipedia.org/wiki/1891": {
+    "title": "Zora Neale Hurston",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1891\" target=\"_blank\">1891</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Zora_Neale_Hurston\" target=\"_blank\">Zora Neale Hurston</a>, American novelist, short story writer, and folklorist (died 1960).</div><div>📖<a href=\"https://archive.org/details/zoranealehurston00robe\" target=\"_blank\">Zora Neale Hurston : a literary biography by Hemenway, Robert E. 1977</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-07_1030cf192a.webp",
+      "/images/01-07_d537d7a1d5.webp",
+      "/images/01-07_c3c42e1463.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-20",
+      "url": "01-07-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1925": {
+    "title": "Gerald Durrell",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1925\" target=\"_blank\">1925</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Gerald_Durrell\" target=\"_blank\">Gerald Durrell</a>, Indian-English zookeeper, conservationist and author, founded <a href=\"https://en.wikipedia.org/wiki/Jersey_Zoo\" target=\"_blank\">Durrell Wildlife Park</a> (died 1995).</div><div>📖<a href=\"https://archive.org/details/geralddurrellaut00bott\" target=\"_blank\">Gerald Durrell by Douglas Botting 1999</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-20",
+      "url": "01-07-2"
+    }
+  }
+}

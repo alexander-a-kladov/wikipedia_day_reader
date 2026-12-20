@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1824": {
+    "title": "Wilkie Collins",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1824\" target=\"_blank\">1824</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Wilkie_Collins\" target=\"_blank\">Wilkie Collins</a>, English novelist, playwright, and short story writer (died 1889).</div><div>📖<a href=\"https://archive.org/details/bwb_W8-BPI-409\" target=\"_blank\">Short stories of Wilkie Collins by Wilkie Collins 1960</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-08_0d36fad718.webp",
+      "/images/01-08_4bf4bf7bc8.webp",
+      "/images/01-08_290d575476.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-20",
+      "url": "01-08-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1942": {
+    "title": "Stephen Hawking",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1942\" target=\"_blank\">1942</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Stephen_Hawking\" target=\"_blank\">Stephen Hawking</a>, English physicist and author (died 2018).</div><div>📖<a href=\"https://archive.org/details/introducingsteph0000mcev_j3i8\" target=\"_blank\">Introducing Stephen Hawking by McEvoy, J. P. (Joseph P.) 2005</a></div>",
+    "section": "births",
+    "tags": [
+      "Science",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-08_3fa4883a10.webp",
+      "/images/01-08_28c9c59c11.webp",
+      "/images/01-08_f6338634f0.webp",
+      "/images/01-08_96fae41de3.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-20",
+      "url": "01-08-2"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1875": {
+    "title": "Gertrude Vanderbilt Whitney",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1875\" target=\"_blank\">1875</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Gertrude_Vanderbilt_Whitney\" target=\"_blank\">Gertrude Vanderbilt Whitney</a>, American sculptor and art collector, founded the <a href=\"https://en.wikipedia.org/wiki/Whitney_Museum_of_American_Art\" target=\"_blank\">Whitney Museum of American Art</a> (died 1942).</div>🎨<a href=\"https://archive.org/details/memorialexhibiti00whit/mode/2up\" target=\"_blank\">Memorial exhibition: Gertrude Vanderbilt Whitney by Whitney Museum of American Art 1943</a>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-09_c1f015116a.webp",
+      "/images/01-09_8d63bb194c.webp",
+      "/images/01-09_868263b14b.webp",
+      "/images/01-09_ca01d6ad67.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-20",
+      "url": "01-09-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1890": {
+    "title": "Karel Čapek",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1890\" target=\"_blank\">1890</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Karel_Čapek\" target=\"_blank\">Karel Čapek</a>, Czech author and playwright (died 1938).</div><div>📖<a href=\"https://archive.org/details/isbn_671466054\" target=\"_blank\">R.U.R. by Karel Capek 1973</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-09_bc0520943a.webp",
+      "/images/01-09_75cc2f89e1.webp",
+      "/images/01-09_9587111ea2.webp",
+      "/images/01-09_3a3f4e6c0e.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-20",
+      "url": "01-09-2"
+    }
+  }
+}
