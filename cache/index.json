@@ -63,6 +63,25 @@
     ]
   },
   {
+    "notes": "notes/01-10.json",
+    "tags": [
+      "Science"
+    ]
+  },
+  {
+    "notes": "notes/01-11.json",
+    "tags": [
+      "Art",
+      "Science"
+    ]
+  },
+  {
+    "notes": "notes/01-12.json",
+    "tags": [
+      "Literature"
+    ]
+  },
+  {
     "notes": "notes/06-01.json",
     "tags": [
       "Music",

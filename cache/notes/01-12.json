@@ -1,0 +1,40 @@
+{
+  "https://en.wikipedia.org/wiki/Jack_London": {
+    "title": "Jack London",
+    "text": "<div>1876 – Birthday of <a href=\"https://en.wikipedia.org/wiki/Jack_London\" target=\"_blank\">Jack London</a>, American novelist and journalist (died 1916).</div><div>📖<a href=\"https://archive.org/details/jack-london_the-call-of-the-wild/mode/2up\" target=\"_blank\">The Call of the Wild by Jack London</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-12_0e1dd43ea8.webp",
+      "/images/01-12_77bfd1ef40.webp",
+      "/images/01-12_b39aec82c3.webp",
+      "/images/01-12_aed8bf15c7.webp",
+      "/images/01-12_90f0532a7f.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-21",
+      "url": "01-12-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Haruki_Murakami": {
+    "title": "Haruki Murakami",
+    "text": "<div>1949 – Birthday of <a href=\"https://en.wikipedia.org/wiki/Haruki_Murakami\" target=\"_blank\">Haruki Murakami</a>, Japanese novelist, short-story writer, and essayist.</div><div>📖&nbsp;<a href=\"https://archive.org/details/haruki-murakami-norwegian-wood\" target=\"_blank\">Haruki Murakami Norwegian Wood by Haruki Murakami 1987</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-12_ae07379685.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-21",
+      "url": "01-12-2"
+    }
+  }
+}
