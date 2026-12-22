@@ -1,0 +1,40 @@
+{
+  "https://en.wikipedia.org/wiki/1622": {
+    "title": "Molière",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1622\" target=\"_blank\">1622</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Molière\" target=\"_blank\">Molière</a>, French actor and playwright (died 1673).</div><div>📖<a href=\"https://archive.org/details/molierecomedies00moli\" target=\"_blank\">Moliere Comedies 1961</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-15_fe12fceadb.webp",
+      "/images/01-15_0598dfd6be.webp",
+      "/images/01-15_60d9935d97.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-22",
+      "url": "01-15-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Sofya_Kovalevskaya": {
+    "title": "Sofia Kovalevskaya",
+    "text": "<div>1850 – Birthday of <a href=\"https://en.wikipedia.org/wiki/Sofya_Kovalevskaya\" target=\"_blank\">Sofia Kovalevskaya</a>, Russian-Swedish mathematician and physicist (died 1891).</div><div>📖<a href=\"https://archive.org/details/mathematiciansar00reim\" target=\"_blank\">Mathematicians are people, too : volume 2 : stories from the lives of great mathematicians by Reimer, Luetta 1995</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/01-15_61e6136a6a.webp",
+      "/images/01-15_78c3e6408b.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-22",
+      "url": "01-15-2"
+    }
+  }
+}

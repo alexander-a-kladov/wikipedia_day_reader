@@ -1,0 +1,44 @@
+{
+  "https://en.wikipedia.org/wiki/1836": {
+    "title": "Henri Fantin-Latour",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1836\" target=\"_blank\">1836</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Henri_Fantin-Latour\" target=\"_blank\">Henri Fantin-Latour</a>, French painter and lithographer (died 1904).</div><div>🎨<a href=\"https://archive.org/details/fantinlatour0000verr\" target=\"_blank\">Fantin-Latour by Verrier, Michelle 1978</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-14_1f0d499db2.webp",
+      "/images/01-14_cec8e0f104.webp",
+      "/images/01-14_efc91f6303.webp",
+      "/images/01-14_e3274c0128.webp",
+      "/images/01-14_6e7008b2cb.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-22",
+      "url": "01-14-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1904": {
+    "title": "Cecil Beaton",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1904\" target=\"_blank\">1904</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Cecil_Beaton\" target=\"_blank\">Cecil Beaton</a>, English photographer, painter, and costume designer (died 1980).</div><div>📸<a href=\"https://archive.org/details/cecilbeatonportr0000ceci\" target=\"_blank\">Cecil Beaton: Portraits and Profiles by Cecil Beaton; Hugo Vickers 2017</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-14_cb6a450484.webp",
+      "/images/01-14_47634f8040.webp",
+      "/images/01-14_ee108db9c4.webp",
+      "/images/01-14_88f4782d2a.webp",
+      "/images/01-14_abfe544f18.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-22",
+      "url": "01-14-2"
+    }
+  }
+}

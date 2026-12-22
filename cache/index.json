@@ -82,6 +82,27 @@
     ]
   },
   {
+    "notes": "notes/01-13.json",
+    "tags": [
+      "Art",
+      "Education"
+    ]
+  },
+  {
+    "notes": "notes/01-14.json",
+    "tags": [
+      "Art"
+    ]
+  },
+  {
+    "notes": "notes/01-15.json",
+    "tags": [
+      "Art",
+      "Literature",
+      "Science"
+    ]
+  },
+  {
     "notes": "notes/06-01.json",
     "tags": [
       "Music",

@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1888": {
+    "title": "The National Geographic Society",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1888\" target=\"_blank\">1888</a> – The <a href=\"https://en.wikipedia.org/wiki/National_Geographic_Society\" target=\"_blank\">National Geographic Society</a> is founded in Washington, D.C.</div><div>📖<a href=\"https://archive.org/details/nationalgeograph0000cdbb\" target=\"_blank\">The National Geographic Society by CDB Bryan 1987</a></div>",
+    "section": "events",
+    "tags": [
+      "Education"
+    ],
+    "images": [
+      "/images/01-13_da6777decb.webp",
+      "/images/01-13_b7aad761f9.webp",
+      "/images/01-13_d542ce5efd.webp",
+      "/images/01-13_4efc71cc36.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-22",
+      "url": "01-13-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Julia_Louis-Dreyfus": {
+    "title": "Julia Louis-Dreyfus",
+    "text": "<div>1961 – Birthday of <a href=\"https://en.wikipedia.org/wiki/Julia_Louis-Dreyfus\" target=\"_blank\">Julia Louis-Dreyfus</a>, American actress, comedian, and producer.</div><div><a href=\"https://archive.org/details/entertainment-weekly-1357-2015-04-03-c\" target=\"_blank\">📖Entertainment Weekly 2015</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-13_cfb66526dd.webp",
+      "/images/01-13_704cb4a19d.webp",
+      "/images/01-13_22ae115c68.webp",
+      "/images/01-13_84deeaf031.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-22",
+      "url": "01-13-2"
+    }
+  }
+}
