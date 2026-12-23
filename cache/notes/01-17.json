@@ -1,0 +1,40 @@
+{
+  "https://en.wikipedia.org/wiki/May_Gibbs": {
+    "title": "May Gibbs",
+    "text": "<div>1877   – Birthday of <a href=\"https://en.wikipedia.org/wiki/May_Gibbs\" target=\"_blank\">May Gibbs</a>, English-Australian author and illustrator (died 1969).</div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-17_41a2950ee3.webp",
+      "/images/01-17_1f86bc8682.webp",
+      "/images/01-17_0bcadac053.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-23",
+      "url": "01-17-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1501": {
+    "title": "Leonhart Fuchs",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1501\" target=\"_blank\">1501</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Leonhart_Fuchs\" target=\"_blank\">Leonhart Fuchs</a>, German physician and botanist (died 1566).</div><div><br></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/01-17_4c2b2756a0.webp",
+      "/images/01-17_2aa0abc19b.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-23",
+      "url": "01-17-2"
+    }
+  }
+}

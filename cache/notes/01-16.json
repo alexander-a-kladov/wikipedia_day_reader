@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1626": {
+    "title": "Lucas Achtschellinck",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1626\" target=\"_blank\">1626</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Lucas_Achtschellinck\" target=\"_blank\">Lucas Achtschellinck</a>, Belgian painter and educator (died 1699).</div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-16_d5b5dddffc.webp",
+      "/images/01-16_8f7d50664a.webp",
+      "/images/01-16_fe24a67500.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-23",
+      "url": "01-16-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1605": {
+    "title": "El ingenioso hidalgo Don Quijote de la Mancha",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1605\" target=\"_blank\">1605</a> – The first edition of <a href=\"https://en.wikipedia.org/wiki/Don_Quixote\" target=\"_blank\">El ingenioso hidalgo Don Quijote de la Mancha</a> (Book One of Don Quixote) by <a href=\"https://en.wikipedia.org/wiki/Miguel_de_Cervantes\" target=\"_blank\">Miguel de Cervantes</a> is published in <a href=\"https://en.wikipedia.org/wiki/Madrid\" target=\"_blank\">Madrid, Spain</a>.</div><div>📖&nbsp;<a href=\"https://archive.org/details/don-quixote-by-miguel-de-cervantes-saavedra-miguel-de-1547-1616/mode/2up\" target=\"_blank\">Don Quixote - Comic - Classic by Miguel De Cervantes</a></div>",
+    "section": "events",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-16_84c0c82c0e.webp",
+      "/images/01-16_a228c52477.webp",
+      "/images/01-16_e14aed4f1f.webp",
+      "/images/01-16_c28df701fa.webp",
+      "/images/01-16_92199c11c9.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-23",
+      "url": "01-16-2"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "https://en.wikipedia.org/wiki/1882": {
+    "title": "A. A. Milne",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1882\" target=\"_blank\">1882</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/A._A._Milne\" target=\"_blank\">A. A. Milne</a>, English author, poet, and playwright (died 1956).</div><div>📖<a href=\"https://archive.org/details/the-house-at-pooh-corner-by-a.-a.-milne-gunston-classics\" target=\"_blank\">THE HOUSE AT POOH CORNER By A. A. MILNE - GUNSTON CLASSICS 1928</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-18_2ac2210ed5.webp",
+      "/images/01-18_17067eed4a.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-23",
+      "url": "01-18-2"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1955": {
+    "title": "Kevin Costner",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1955\" target=\"_blank\">1955</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Kevin_Costner\" target=\"_blank\">Kevin Costner</a>, American actor, director, and producer.</div><div>📖<a href=\"https://archive.org/details/kevincostnerunau00keit\" target=\"_blank\">Kevin Costner : the unauthorized biography by Keith, Todd 1991</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-18_5f14ddaf89.webp",
+      "/images/01-18_fcc7e6596a.webp",
+      "/images/01-18_f0b07d061c.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-23",
+      "url": "01-18-1"
+    }
+  }
+}
