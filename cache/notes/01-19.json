@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/1809": {
+    "title": "Edgar Allan Poe",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1809\" target=\"_blank\">1809</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Edgar_Allan_Poe\" target=\"_blank\">Edgar Allan Poe</a>, American short story writer, poet, and critic (died 1849).</div><div>📖<a href=\"https://archive.org/details/edgarallanpoe0000unse_o1m4\" target=\"_blank\">Edgar Allan Poe 2008</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-19_3eb32d4575.webp",
+      "/images/01-19_d1bb022ff4.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-24",
+      "url": "01-19-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1839": {
+    "title": "Paul Cézanne",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1839\" target=\"_blank\">1839</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Paul_Cézanne\" target=\"_blank\">Paul Cézanne</a>, French painter (died 1906).</div><div>🎨<a href=\"https://archive.org/details/paulcezanne00harr\" target=\"_blank\">Paul Cezanne by Harris, Nathaniel; Cezanne, Paul 2003</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-19_c0e9e4a0e8.webp",
+      "/images/01-19_aa88f04f5b.webp",
+      "/images/01-19_7f5a35c56a.webp",
+      "/images/01-19_0e432992cf.webp",
+      "/images/01-19_19fa812ce2.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-24",
+      "url": "01-19-2"
+    }
+  }
+}

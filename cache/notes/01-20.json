@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1946": {
+    "title": "David Lynch",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1946\" target=\"_blank\">1946</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/David_Lynch\" target=\"_blank\">David Lynch</a>, American director, producer, and screenwriter (died 2025).</div><div>📖<a href=\"https://archive.org/details/david-lynch-his-work-his-world-tom-huddleston-1-2025-frances-lincoln-97818360059\" target=\"_blank\">David Lynch His Work, His World</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-20_2696c23a23.webp",
+      "/images/01-20_74c3f40731.webp",
+      "/images/01-20_0252bfe975.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-24",
+      "url": "01-20-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1920": {
+    "title": "Federico Fellini",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1920\" target=\"_blank\">1920</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Federico_Fellini\" target=\"_blank\">Federico Fellini</a>, Italian director and screenwriter (died 1993).</div><div>📖<a href=\"https://archive.org/details/filmsoffedericof0000fava\" target=\"_blank\">The films of Federico Fellini by Fava, Claudio G., 1990</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-20_1ee1148051.webp",
+      "/images/01-20_b1dfd4b9b5.webp",
+      "/images/01-20_bbe755bfb1.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-24",
+      "url": "01-20-2"
+    }
+  }
+}

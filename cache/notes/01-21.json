@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/1882": {
+    "title": "Pavel Florensky",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1882\" target=\"_blank\">1882</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Pavel_Florensky\" target=\"_blank\">Pavel Florensky</a>, Russian mathematician and theologian (died 1937).</div><div>📖<a href=\"https://archive.org/details/d2867225-18a7-473f-ba59-e314b6ac9dd2/mode/2up\" target=\"_blank\">Space Oddity: Exercises in Art and Philosophy by Giulia Gelmi; Anastasia Kozachenko-Stravinsky; Andrea Nalesso 2022</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/01-21_ecafa552ee.webp",
+      "/images/01-21_337f9527cb.webp",
+      "/images/01-21_3a7e4cb4f9.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-24",
+      "url": "01-21-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Umberto_Nobile": {
+    "title": "Umberto Nobile",
+    "text": "<div>1885   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Umberto_Nobile\" target=\"_blank\">Umberto Nobile</a>, Italian engineer and explorer (died 1978).</div><div>📖<a href=\"https://archive.org/details/greatexplorers0000ross\" target=\"_blank\">Great explorers by Ross, Stewart 2013</a></div>",
+    "section": "births",
+    "tags": [
+      "Science",
+      "Inventions"
+    ],
+    "images": [
+      "/images/01-21_07a41bf5c4.webp",
+      "/images/01-21_fac8cd7974.webp",
+      "/images/01-21_3e8e21736a.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-24",
+      "url": "01-21-2"
+    }
+  }
+}
