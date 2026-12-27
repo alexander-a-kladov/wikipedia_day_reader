@@ -1,0 +1,40 @@
+{
+  "https://en.wikipedia.org/wiki/1955": {
+    "title": "Eddie Van Halen",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1955\" target=\"_blank\">1955</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Eddie_Van_Halen\" target=\"_blank\">Eddie Van Halen</a>, Dutch-American guitarist, songwriter, and producer (died 2020).</div><div>📖<a href=\"https://archive.org/details/eddie-van-halen-2021-a-b\" target=\"_blank\">Eddie Van Halen by Bauer Media Group 2020</a></div>",
+    "section": "births",
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "images": [
+      "/images/01-26_2d4456c9fc.webp",
+      "/images/01-26_dee20a9d15.webp",
+      "/images/01-26_19658e62a5.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-26-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/Maria_von_Trapp": {
+    "title": "Maria von Trapp",
+    "text": "<div>1905   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Maria_von_Trapp\" target=\"_blank\">Maria von Trapp</a>, Austrian-American singer (died 1987).</div><div>📖<a href=\"https://archive.org/details/mariavontrapptra0000tieh\" target=\"_blank\">Maria von Trapp and the Trapp Family Singers by Tiehel, Amy A 2017</a></div>",
+    "section": "births",
+    "tags": [
+      "Music"
+    ],
+    "images": [
+      "/images/01-26_fe9a204583.webp",
+      "/images/01-26_035a3973d6.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-26-2"
+    }
+  }
+}
