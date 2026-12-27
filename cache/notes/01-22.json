@@ -1,0 +1,43 @@
+{
+  "https://en.wikipedia.org/wiki/Sergei_Eisenstein": {
+    "title": "Sergei Eisenstein",
+    "text": "<div>1898   – Birthday of <a href=\"https://en.wikipedia.org/wiki/Sergei_Eisenstein\" target=\"_blank\">Sergei Eisenstein</a>, Russian director and screenwriter (died 1948).</div><div>📖<a href=\"https://archive.org/details/sergeieisenstein0000omah\" target=\"_blank\">Sergei Eisenstein by O'Mahony, Mike 2008</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-22_b0bb0c8283.webp",
+      "/images/01-22_23741985ca.webp",
+      "/images/01-22_e1f0dc4e2e.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-22-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1879": {
+    "title": "Francis Picabia",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1879\" target=\"_blank\">1879</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Francis_Picabia\" target=\"_blank\">Francis Picabia</a>, French painter and poet (died 1953).</div><div>🎨<a href=\"https://archive.org/details/francispicabia0000vari/mode/2up\" target=\"_blank\">Francis Picabia 1985</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-22_c2bfe3311a.webp",
+      "/images/01-22_6802f8a1d8.webp",
+      "/images/01-22_98a1ae5613.webp",
+      "/images/01-22_ed14738b6e.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-22-2"
+    }
+  }
+}

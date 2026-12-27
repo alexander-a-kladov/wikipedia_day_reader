@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/1776": {
+    "title": "E. T. A. Hoffmann",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1776\" target=\"_blank\">1776</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/E._T._A._Hoffmann\" target=\"_blank\">E. T. A. Hoffmann</a>, German jurist, author, and composer (died 1822).</div><div>📖<a href=\"https://archive.org/details/etahoffmann0000hoff\" target=\"_blank\">E. T. A. Hoffmann by Hoffmann, E. T. A. (Ernst Theodor Amadeus) 1974</a></div>",
+    "section": "births",
+    "tags": [
+      "Music",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-24_d62a1a2a10.webp",
+      "/images/01-24_3d9a551f57.webp",
+      "/images/01-24_6936401a58.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-24-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1857": {
+    "title": "The University of Calcutta",
+    "text": "<a href=\"https://en.wikipedia.org/wiki/1857\" target=\"_blank\">1857</a> – The <a href=\"https://en.wikipedia.org/wiki/University_of_Calcutta\" target=\"_blank\">University of Calcutta</a> is formally founded as the first fully fledged university in <a href=\"https://en.wikipedia.org/wiki/South_Asia\" target=\"_blank\">South Asia</a>.",
+    "section": "events",
+    "tags": [
+      "Education"
+    ],
+    "images": [
+      "/images/01-24_22a053408a.webp",
+      "/images/01-24_7189058a46.webp",
+      "/images/01-24_642dc9f05a.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-24-2"
+    }
+  }
+}

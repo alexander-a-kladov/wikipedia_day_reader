@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/1832": {
+    "title": "Édouard Manet",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1832\" target=\"_blank\">1832</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Édouard_Manet\" target=\"_blank\">Édouard Manet</a>, French painter (died 1883).</div><div><a href=\"https://archive.org/details/douardmanet0000mane\" target=\"_blank\">📖Édouard Manet by Manet, Édouard 1962</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-23_72b4eff326.webp",
+      "/images/01-23_08edd61b8f.webp",
+      "/images/01-23_9aaad8638d.webp",
+      "/images/01-23_41d603433d.webp",
+      "/images/01-23_e96780c179.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-23-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1783": {
+    "title": "Stendhal",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1783\" target=\"_blank\">1783</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Stendhal\" target=\"_blank\">Stendhal</a>, French novelist (died 1842).</div><div>📖<a href=\"https://archive.org/details/stendhal-1783-1842-memoirs-of-a-tourist\" target=\"_blank\">\"Memoirs Of A Tourist'' by Stendhal 1842</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-23_c15bef4093.webp",
+      "/images/01-23_03c5840fe8.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-27",
+      "url": "01-23-2"
+    }
+  }
+}
