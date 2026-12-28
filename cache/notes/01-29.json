@@ -1,0 +1,40 @@
+{
+  "https://en.wikipedia.org/wiki/1860": {
+    "title": "Anton Chekhov",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1860\" target=\"_blank\">1860</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Anton_Chekhov\" target=\"_blank\">Anton Chekhov</a>, Russian playwright and short story writer (died 1904).</div><div>📖&nbsp;<a href=\"https://archive.org/details/anton-chekov-and-his-times-raduga-1990_202407\" target=\"_blank\">Anton Chekhov And His Times by Anton Chekhov 1990</a></div>",
+    "section": "births",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-29_8dff2f101c.webp",
+      "/images/01-29_8233fda776.webp",
+      "/images/01-29_7537d5dee0.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-28",
+      "url": "01-29-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1926": {
+    "title": "Abdus Salam",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1926\" target=\"_blank\">1926</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Abdus_Salam\" target=\"_blank\">Abdus Salam</a>, Pakistani-British physicist and academic, <a href=\"https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics\" target=\"_blank\">Nobel Prize</a> laureate (died 1996).</div><div>📖<a href=\"https://archive.org/details/selected-papers-of-abdus-salam-with-commentary/mode/2up\" target=\"_blank\">Selected Papers Of Abdus Salam (with Commentary) by Abdus Salam</a></div>",
+    "section": "births",
+    "tags": [
+      "Science"
+    ],
+    "images": [
+      "/images/01-29_83dc84a59f.webp",
+      "/images/01-29_29b3fa7597.webp",
+      "/images/01-29_0765d4efd1.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-28",
+      "url": "01-29-2"
+    }
+  }
+}

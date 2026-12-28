@@ -1,0 +1,42 @@
+{
+  "https://en.wikipedia.org/wiki/1913": {
+    "title": "Amrita Sher-Gil",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1913\" target=\"_blank\">1913</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Amrita_Sher-Gil\" target=\"_blank\">Amrita Sher-Gil</a>, Hungarian-Indian painter (died 1941).</div><div>📖<a href=\"https://archive.org/details/auwq_marg-amrita-sher-gil-1972-bombay-marg-publications/mode/2up\" target=\"_blank\">Marg( Amrita Sher Gil) 1972 Bombay Marg Publications</a></div>",
+    "section": "births",
+    "tags": [
+      "Art"
+    ],
+    "images": [
+      "/images/01-30_607717bfe2.webp",
+      "/images/01-30_2db7530207.webp",
+      "/images/01-30_2567717a54.webp",
+      "/images/01-30_f28579af20.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-28",
+      "url": "01-30-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1930": {
+    "title": "Gene Hackman",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1930\" target=\"_blank\">1930</a> – Birthday of <a href=\"https://en.wikipedia.org/wiki/Gene_Hackman\" target=\"_blank\">Gene Hackman</a>, American actor and author (died 2025).</div><div>📖<a href=\"https://archive.org/details/genehackman00mich\" target=\"_blank\">Gene Hackman by Munn, Michael 1997</a></div>",
+    "section": "births",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "images": [
+      "/images/01-30_1756ecb2c7.webp",
+      "/images/01-30_33103dbef3.webp",
+      "/images/01-30_c2081a36be.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-28",
+      "url": "01-30-2"
+    }
+  }
+}

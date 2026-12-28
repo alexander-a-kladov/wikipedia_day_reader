@@ -1,0 +1,41 @@
+{
+  "https://en.wikipedia.org/wiki/1724": {
+    "title": "The Russian Academy of Sciences",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1724\" target=\"_blank\">1724</a> – The <a href=\"https://en.wikipedia.org/wiki/Russian_Academy_of_Sciences\" target=\"_blank\">Russian Academy of Sciences</a> is founded in <a href=\"https://en.wikipedia.org/wiki/St._Petersburg\" target=\"_blank\">St. Petersburg</a>, Russia, by <a href=\"https://en.wikipedia.org/wiki/Peter_the_Great\" target=\"_blank\">Peter the Great</a>, and implemented by Senate decree. It is called the St. Petersburg Academy of Sciences until 1917.</div><div><br></div>",
+    "section": "events",
+    "tags": [
+      "Education"
+    ],
+    "images": [
+      "/images/01-28_ef31426891.webp",
+      "/images/01-28_dbdb044d76.webp",
+      "/images/01-28_96528bf026.webp",
+      "/images/01-28_96132fd4ff.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-28",
+      "url": "01-28-1"
+    }
+  },
+  "https://en.wikipedia.org/wiki/1813": {
+    "title": "Pride and Prejudice",
+    "text": "<div><a href=\"https://en.wikipedia.org/wiki/1813\" target=\"_blank\">1813</a> – <a href=\"https://en.wikipedia.org/wiki/Jane_Austen\" target=\"_blank\">Jane Austen</a>'s <a href=\"https://en.wikipedia.org/wiki/Pride_and_Prejudice_(novel)\" target=\"_blank\">Pride and Prejudice</a> is first published in the <a href=\"https://en.wikipedia.org/wiki/United_Kingdom\" target=\"_blank\">United Kingdom</a>.</div><div>📖&nbsp;<a href=\"https://archive.org/details/prideprejud00aust\" target=\"_blank\">Pride and prejudice by Austen, Jane 2003</a></div>",
+    "section": "events",
+    "tags": [
+      "Literature"
+    ],
+    "images": [
+      "/images/01-28_3d311ff7d2.webp",
+      "/images/01-28_7c8bda6bb9.webp",
+      "/images/01-28_8ce6e77ebe.webp"
+    ],
+    "image_captions": {},
+    "pub_status": "published",
+    "published": {
+      "date": "2026-12-28",
+      "url": "01-28-2"
+    }
+  }
+}

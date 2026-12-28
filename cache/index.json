@@ -190,6 +190,35 @@
     ]
   },
   {
+    "notes": "notes/01-28.json",
+    "tags": [
+      "Education",
+      "Literature"
+    ]
+  },
+  {
+    "notes": "notes/01-29.json",
+    "tags": [
+      "Literature",
+      "Science"
+    ]
+  },
+  {
+    "notes": "notes/01-30.json",
+    "tags": [
+      "Art",
+      "Literature"
+    ]
+  },
+  {
+    "notes": "notes/01-31.json",
+    "tags": [
+      "Art",
+      "Literature",
+      "Science"
+    ]
+  },
+  {
     "notes": "notes/06-01.json",
     "tags": [
       "Music",
